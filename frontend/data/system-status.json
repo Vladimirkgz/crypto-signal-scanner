@@ -3,10 +3,10 @@
   "health": "HEALTHY",
   "version": "1.1.0",
   "lastScan": {
-    "scheduledAt": 1795915800000,
-    "executedAt": 1795915849331,
-    "jitterSeconds": 49.3,
-    "durationMs": 105248,
+    "scheduledAt": 1795916700000,
+    "executedAt": 1795916738009,
+    "jitterSeconds": 38.0,
+    "durationMs": 128342,
     "status": "OK",
     "universeSize": 100,
     "universeSource": "binance-futures-mirror",
@@ -20,13 +20,13 @@
     "rejects": {
       "htf_conflict": 67,
       "regime_ranging": 43,
-      "volume_thin": 23,
-      "no_structure_event": 1,
+      "volume_thin": 19,
+      "no_structure_event": 2,
       "htf_not_aligned": 50,
       "volatility_out_of_band": 4,
-      "momentum_adx_low": 5,
-      "no_liquidity_sweep": 1,
-      "momentum_rsi_out_of_band": 6
+      "momentum_adx_low": 3,
+      "momentum_rsi_out_of_band": 11,
+      "no_displacement": 1
     },
     "rejectFunnel": [
       {
@@ -47,22 +47,22 @@
       },
       {
         "stage": "momentum_adx_low",
-        "rejected": 5
+        "rejected": 3
       },
       {
         "stage": "momentum_rsi_out_of_band",
-        "rejected": 6
+        "rejected": 11
       },
       {
         "stage": "volume_thin",
-        "rejected": 23
-      },
-      {
-        "stage": "no_liquidity_sweep",
-        "rejected": 1
+        "rejected": 19
       },
       {
         "stage": "no_structure_event",
+        "rejected": 2
+      },
+      {
+        "stage": "no_displacement",
         "rejected": 1
       }
     ],
@@ -78,104 +78,14 @@
     "apiHealth": "DEGRADED",
     "dataFreshness": {
       "label": "LIVE",
-      "newestCandleCloseMs": 1795915799999,
-      "ageSeconds": 49.3
+      "newestCandleCloseMs": 1795916699999,
+      "ageSeconds": 38.0
     },
     "activeSignals": 0
   },
-  "lastSuccessfulScan": 1795915849331,
-  "nextExpectedScanAt": 1795916700000,
+  "lastSuccessfulScan": 1795916738009,
+  "nextExpectedScanAt": 1795917600000,
   "logs": [
-    {
-      "ts": 1795906861619,
-      "level": "info",
-      "msg": "scan start v1.1.0 scheduled=1795906800000 actual=1795906861616 (jitter 61.6s)"
-    },
-    {
-      "ts": 1795906871760,
-      "level": "info",
-      "msg": "universe: 100 symbols selected from 518 USDT perp candidates (binance-futures-mirror)"
-    },
-    {
-      "ts": 1795906890038,
-      "level": "info",
-      "msg": "klines collected for 20/100 symbols"
-    },
-    {
-      "ts": 1795906906555,
-      "level": "info",
-      "msg": "klines collected for 40/100 symbols"
-    },
-    {
-      "ts": 1795906922017,
-      "level": "info",
-      "msg": "klines collected for 60/100 symbols"
-    },
-    {
-      "ts": 1795906938841,
-      "level": "info",
-      "msg": "klines collected for 80/100 symbols"
-    },
-    {
-      "ts": 1795906955999,
-      "level": "info",
-      "msg": "klines collected for 100/100 symbols"
-    },
-    {
-      "ts": 1795906956228,
-      "level": "info",
-      "msg": "derivatives: funding rates for 961 symbols"
-    },
-    {
-      "ts": 1795906960190,
-      "level": "info",
-      "msg": "rejected 62x htf_conflict (e.g. HTF conflict (4H=strong_bearish,1H=strong_bearish))"
-    },
-    {
-      "ts": 1795906960190,
-      "level": "info",
-      "msg": "rejected 61x htf_not_aligned (e.g. HTF not aligned (4H=neutral,1H=neutral))"
-    },
-    {
-      "ts": 1795906960190,
-      "level": "info",
-      "msg": "rejected 39x regime_ranging (e.g. 4H regime RANGING)"
-    },
-    {
-      "ts": 1795906960190,
-      "level": "info",
-      "msg": "rejected 17x volume_thin (e.g. relVol 0.56 < 1.2)"
-    },
-    {
-      "ts": 1795906960190,
-      "level": "info",
-      "msg": "rejected 11x momentum_rsi_out_of_band (e.g. RSI 38.1 outside [45,74])"
-    },
-    {
-      "ts": 1795906960190,
-      "level": "info",
-      "msg": "rejected 5x volatility_out_of_band (e.g. volatility out of band (3.281%))"
-    },
-    {
-      "ts": 1795906960190,
-      "level": "info",
-      "msg": "rejected 5x momentum_adx_low (e.g. ADX 10.8 < 15 and not emerging)"
-    },
-    {
-      "ts": 1795906960190,
-      "level": "info",
-      "msg": "no qualifying setups this scan -- zero signals generated"
-    },
-    {
-      "ts": 1795907737382,
-      "level": "info",
-      "msg": "scan start v1.1.0 scheduled=1795907700000 actual=1795907737378 (jitter 37.4s)"
-    },
-    {
-      "ts": 1795907748584,
-      "level": "info",
-      "msg": "universe: 100 symbols selected from 518 USDT perp candidates (binance-futures-mirror)"
-    },
     {
       "ts": 1795907767356,
       "level": "info",
@@ -1083,6 +993,96 @@
     },
     {
       "ts": 1795915954578,
+      "level": "info",
+      "msg": "no qualifying setups this scan -- zero signals generated"
+    },
+    {
+      "ts": 1795916738012,
+      "level": "info",
+      "msg": "scan start v1.1.0 scheduled=1795916700000 actual=1795916738009 (jitter 38.0s)"
+    },
+    {
+      "ts": 1795916749171,
+      "level": "info",
+      "msg": "universe: 100 symbols selected from 518 USDT perp candidates (binance-futures-mirror)"
+    },
+    {
+      "ts": 1795916770530,
+      "level": "info",
+      "msg": "klines collected for 20/100 symbols"
+    },
+    {
+      "ts": 1795916793285,
+      "level": "info",
+      "msg": "klines collected for 40/100 symbols"
+    },
+    {
+      "ts": 1795916814624,
+      "level": "info",
+      "msg": "klines collected for 60/100 symbols"
+    },
+    {
+      "ts": 1795916837008,
+      "level": "info",
+      "msg": "klines collected for 80/100 symbols"
+    },
+    {
+      "ts": 1795916860605,
+      "level": "info",
+      "msg": "klines collected for 100/100 symbols"
+    },
+    {
+      "ts": 1795916861057,
+      "level": "info",
+      "msg": "derivatives: funding rates for 961 symbols"
+    },
+    {
+      "ts": 1795916866350,
+      "level": "info",
+      "msg": "rejected 67x htf_conflict (e.g. HTF conflict (4H=strong_bearish,1H=strong_bearish))"
+    },
+    {
+      "ts": 1795916866350,
+      "level": "info",
+      "msg": "rejected 50x htf_not_aligned (e.g. HTF not aligned (4H=neutral,1H=neutral))"
+    },
+    {
+      "ts": 1795916866350,
+      "level": "info",
+      "msg": "rejected 43x regime_ranging (e.g. 4H regime RANGING)"
+    },
+    {
+      "ts": 1795916866350,
+      "level": "info",
+      "msg": "rejected 19x volume_thin (e.g. relVol 1.13 < 1.2)"
+    },
+    {
+      "ts": 1795916866350,
+      "level": "info",
+      "msg": "rejected 11x momentum_rsi_out_of_band (e.g. RSI 58.2 outside [26,55])"
+    },
+    {
+      "ts": 1795916866350,
+      "level": "info",
+      "msg": "rejected 4x volatility_out_of_band (e.g. volatility out of band (3.959%))"
+    },
+    {
+      "ts": 1795916866350,
+      "level": "info",
+      "msg": "rejected 3x momentum_adx_low (e.g. ADX 11.6 < 15 and not emerging)"
+    },
+    {
+      "ts": 1795916866350,
+      "level": "info",
+      "msg": "rejected 2x no_structure_event (e.g. no CHoCH/BOS after sweep)"
+    },
+    {
+      "ts": 1795916866350,
+      "level": "info",
+      "msg": "rejected 1x no_displacement (e.g. no displacement after structure event)"
+    },
+    {
+      "ts": 1795916866350,
       "level": "info",
       "msg": "no qualifying setups this scan -- zero signals generated"
     }
